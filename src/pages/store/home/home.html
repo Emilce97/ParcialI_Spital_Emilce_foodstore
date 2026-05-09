@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Store - Catálogo</title>
+  <link rel="stylesheet" href="../../../../src/style.css">
+</head>
+<body>
+
+  <header>
+    <h1> Food Store</h1>
+    <a href="../cart/cart.html" id="cartLink">🛒 Ver carrito (<span id="cartCount">0</span>)</a>
+  </header>
+
+  <main>
+    <!-- Buscador -->
+    <input type="text" id="searchInput" placeholder="Buscar producto...">
+
+    <div class="container">
+
+      <!-- Menú lateral de categorías -->
+      <aside>
+        <h3>Categorías</h3>
+        <ul id="categoryList"></ul>
+      </aside>
+
+      <!-- Productos -->
+      <section id="productGrid"></section>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2024-2026   Food Store. Todos los derechos reservados.</p>
+    <p>Contacto: foodstoreVLA@gmail.com</p>
+    <p>Tel: +54-1445287878</p>
+  </footer>
+
+  <script type="module" src="./home.ts"></script>
+</body>
+</html>
